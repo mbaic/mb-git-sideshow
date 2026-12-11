@@ -1,5 +1,5 @@
 // Regenerates the PNG mockups in docs/mocks/ from fixture repos, using the SDK stub and headless Chromium.
-// Usage: node docs/mocks/generate.mjs   (needs the `playwright` package resolvable; not run by CI)
+// Usage: node docs/mocks/generate.mjs   (needs the `playwright` package resolvable)
 import { execFileSync } from "node:child_process";
 import { writeFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
